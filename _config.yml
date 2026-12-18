@@ -1,0 +1,8 @@
+title: NextMSC Insights
+description: Market research insights from Next Move Strategy Consulting
+url: "https://nextmsc-insights.github.io"
+theme: minima
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
